@@ -1,0 +1,38 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=windows-1251"><title>Технороникс. Куб-Нано/Pro</title><link href="/mchp.css" rel="stylesheet" type="text/css"/><style>select.l{width: 100px; margin-left: 5px;}input.l{width: 100px;}th{text-align: left;}.err{color: red;}.ex{color: black;}</style>
+<script src="/mchp.js" type="application/javascript"></script></head>
+<body>
+<div id="shadow-one">
+<div id="shadow-two">
+<div id="shadow-three">
+<div id="shadow-four">
+<div id="page">
+<div style="padding:0 0 5px 5px"><h2>Технороникс</h2><h4>Куб-Нано/Pro</h4></div>
+<div id="title"></div>
+<div id="menu">
+<a href="/static.htm">Состояние</a>
+<a href="/index.htm">Сетевые настройки</a>
+<a href="/config.htm">Конфигурация</a>
+<a href="/nauth.htm">Сменить пароль</a>
+<a href="/log.htm">Перезагрузка</a>
+</div>
+<!--header end-->
+<div id="content">
+<h2>Сеть</h2>
+<form method="post" action="/index.htm" name="setnet">
+<fieldset>
+<table>
+<tr><td>MAC-адрес:</td><td><input type="text" name="mac"/></td></tr>
+<tr><td>IP-адрес:</td><td><input type="text" name="ip"/></td></tr>
+<tr><td>Шлюз:</td><td><input type="text" name="gw"/></td></tr>
+<tr><td>Маска подсети:</td><td><input type="text" name="sub"/></td></tr>
+</table>
+<div><input type="submit" class="sm" value="Сохранить"/></div>
+</fieldset>
+</form>
+</div>
+<!--footerstart-->
+<div class="spacer">&nbsp;</div>
+<div id="footer"><a href="http://ttronics.ru/">© ООО «Технотроникс» </a></div>
+</div></div></div></div></div></body></html>
